@@ -20,7 +20,7 @@ By the end of this tutorial you will be able to:
 
 ## What is PHP?
 
-From the **PHP** [website](http://php.net/manual/en/intro-whatis.php)
+From the **PHP** [website](https://www.php.net/manual/en/introduction.php)
 
 > PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used open source general-purpose scripting language that is especially suited for web development and can be embedded into HTML.
 
